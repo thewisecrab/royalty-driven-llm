@@ -37,7 +37,7 @@ classifiers = [
   "Topic :: Software Development :: Libraries :: Python Modules"
 ]
 dependencies = [
-  "cryptography>=50.0.0,<51",
+  "cryptography>=50.0.0,<52",
 ]
 
 [project.optional-dependencies]
